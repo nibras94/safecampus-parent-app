@@ -1,0 +1,5 @@
+{
+  "name": "SafeCampus Parent App",
+  "description": "A parent portal for tracking student attendance and receiving real-time notifications, integrated with Supabase.",
+  "requestFramePermissions": []
+}
